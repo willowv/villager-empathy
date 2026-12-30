@@ -1,0 +1,29 @@
+{
+  "config.jade.plugin_villager_empathy.villager_bed": "Villager Bed",
+  "jade.villager_empathy.needs_bed": "No bed",
+
+  "config.jade.plugin_villager_empathy.villager_meeting_point": "Villager Meeting Point",
+  "jade.villager_empathy.needs_meeting_point": "No meeting point",
+
+  "config.jade.plugin_villager_empathy.poi_owner": "Bed/Workstation Owner",
+  "jade.villager_empathy.bed_owner": "%s's bed",
+  "jade.villager_empathy.bed_unclaimed": "Available",
+  "jade.villager_empathy.bed_claimed": "Claimed",
+  "jade.villager_empathy.bed_decorative": "Non-Villager",
+  "jade.villager_empathy.workstation_owner": "%s's workstation",
+  "jade.villager_empathy.workstation_unclaimed": "Available workstation",
+  "jade.villager_empathy.workstation_claimed": "Claimed workstation",
+  "jade.villager_empathy.workstation_decorative": "Non-Villager",
+
+  "config.jade.plugin_villager_empathy.villager_activity": "Villager Activity",
+  "jade.villager_empathy.activity": "Activity: %s",
+  "jade.villager_empathy.activity.minecraft.idle": "idle",
+  "jade.villager_empathy.activity.minecraft.work": "working",
+  "jade.villager_empathy.activity.minecraft.meet": "meeting",
+  "jade.villager_empathy.activity.minecraft.rest": "resting",
+  "jade.villager_empathy.activity.minecraft.play": "playing",
+  "jade.villager_empathy.activity.minecraft.panic": "panicking",
+  "jade.villager_empathy.activity.minecraft.hide": "hiding",
+  "jade.villager_empathy.activity.minecraft.pre_raid": "preparing for raid",
+  "jade.villager_empathy.activity.minecraft.raid": "sheltering from raid"
+}
