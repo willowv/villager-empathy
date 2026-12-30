@@ -21,6 +21,7 @@
 package dev.willowv.villager_empathy;
 
 import net.minecraft.world.entity.npc.Villager;
+import net.minecraft.world.level.block.Block;
 import snownee.jade.api.IWailaClientRegistration;
 import snownee.jade.api.IWailaCommonRegistration;
 import snownee.jade.api.IWailaPlugin;
@@ -35,6 +36,8 @@ public final class VillagerEmpathyJadePlugin implements IWailaPlugin {
         registration.registerEntityDataProvider(VillagerBedProvider.INSTANCE, Villager.class);
         registration.registerEntityDataProvider(VillagerMeetingPointProvider.INSTANCE, Villager.class);
         registration.registerEntityDataProvider(VillagerActivityProvider.INSTANCE, Villager.class);
+        // Block.class: workstations are many block classes (vanilla and modded); shouldRequestData filters.
+        registration.registerBlockDataProvider(PoiOwnerProvider.INSTANCE, Block.class);
     }
 
     @Override
@@ -42,5 +45,6 @@ public final class VillagerEmpathyJadePlugin implements IWailaPlugin {
         registration.registerEntityComponent(VillagerBedProvider.INSTANCE, Villager.class);
         registration.registerEntityComponent(VillagerMeetingPointProvider.INSTANCE, Villager.class);
         registration.registerEntityComponent(VillagerActivityProvider.INSTANCE, Villager.class);
+        registration.registerBlockComponent(PoiOwnerProvider.INSTANCE, Block.class);
     }
 }
