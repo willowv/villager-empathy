@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## [1.0.0] - 2026/12/30
+
 ### Added
 - When looking at a Villager with this Jade plug-in enabled, view:
   - Whether they have a claimed bed
